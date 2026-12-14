@@ -78,6 +78,7 @@ If you find this repository useful, please consider citing our works on missing 
   - [🧠 In-Training Approaches](#-in-training-approaches)
   - [🧩 Pre-Processing (Model-Agnostic) Imputation](#-pre-processing-model-agnostic-imputation)
 - [🏛️ Workshops](#️-workshops)
+- [📰 Special Issues](#-special-issues)
 - [🤝 Contributing](#-contributing)
 - [📬 Contact](#-contact)
 - [📄 License](#-license)
@@ -128,10 +129,20 @@ Methods that impute missing features before training, so any multimodal recommen
 
 Workshops on topics related to missing modalities in multimodal recommendation.
 
-| # | Workshop | Venue | Year |
-|:-:|----------|:-----:|:----:|
-| 1 | [First International Workshop on Data Quality-Aware Multimodal Recommendation (DaQuaMRec)](https://doi.org/10.1145/3705328.3748001) | RecSys | 2025 |
-| 2 | [Second International Workshop on Data Quality-Aware Multimodal Recommendation (DaQuaMRec)](https://doi.org/10.1145/3773078.3831729) | RecSys | 2026 |
+| # | Workshop | Venue | Year | Website |
+|:-:|----------|:-----:|:----:|:-------:|
+| 1 | [First International Workshop on Data Quality-Aware Multimodal Recommendation (DaQuaMRec)](https://doi.org/10.1145/3705328.3748001) | RecSys | 2025 | [Link](https://sites.google.com/view/daquamrec2025) |
+| 2 | [Second International Workshop on Data Quality-Aware Multimodal Recommendation (DaQuaMRec)](https://doi.org/10.1145/3773078.3831729) | RecSys | 2026 | [Link](https://sites.google.com/view/daquamrec2026) |
+
+---
+
+## 📰 Special Issues
+
+Journal special issues on topics related to missing modalities in multimodal recommendation.
+
+| # | Special Issue | Journal | Year | Call for Papers |
+|:-:|---------------|:-------:|:----:|:---------------:|
+| 1 | Challenges in Modern Multimodal Recommender Systems | ACM TORS | 2026 | [CfP](https://recommender-systems.com/wp-content/uploads/2026/03/2026-ACM-TORS-CFP-Challenges-MMRS.pdf) |
 
 ---
 
